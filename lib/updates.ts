@@ -7,6 +7,17 @@ export type UpdateEntry = {
 
 export const UPDATE_ENTRIES: UpdateEntry[] = [
   {
+    date: "2026-11-30",
+    title: "Research Weekly Issue 016 published",
+    summary:
+      "Five papers examine labor market power, personalized pricing, Brexit, merger enforcement, and digital antitrust. The selection includes two journal articles and three working or discussion papers from four sources.",
+    items: [
+      "Published Issue 016 for the 24–30 November review window and scheduled the next update for 7 December at 08:00 China Standard Time.",
+      "Preserved the full text of Issue 015 in the Research Weekly archive.",
+      "Verified release dates and research claims against journal or institutional records; no extended lookback was needed."
+    ]
+  },
+  {
     date: "2026-11-23",
     title: "Research Weekly Issue 015 published",
     summary:

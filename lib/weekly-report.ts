@@ -29,163 +29,134 @@ export type WeeklyReportIssue = {
 };
 
 export const WEEKLY_REPORT: WeeklyReportIssue = {
-  issue: "Issue 015",
-  publishedAt: "23 November 2026",
-  period: "Review window: 18–23 November 2026",
+  issue: "Issue 016",
+  publishedAt: "30 November 2026",
+  period: "Review window: 24–30 November 2026",
   headline:
-    "New research on adverse selection, procurement evidence, stakeholder governance, CEO incentives, bureaucratic rigidity, and taxpayer behavior",
+    "New research on minimum wages, personalized pricing, merger enforcement, digital antitrust, and the economic effects of Brexit",
   editorialNote:
-    "Research Weekly tracks newly released law-and-economics scholarship. Each entry identifies the paper's status and source date, then separates its question, method, contribution, and interpretation boundary.",
+    "This issue pairs two new journal articles with three discussion or working papers. The entries distinguish evidence from observed decisions and outcomes from implications that depend on a model.",
   coverageNote:
-    "This issue reviews research released after Issue 014, covering 18–23 November 2026. The final selection contains six papers from three independent research series: two CEPR Discussion Papers, two ECGI Finance Working Papers, and two NBER Working Papers, so each source supplies one-third of the issue. CEPR and ECGI provide exact publication dates from 19 to 23 November. NBER identifies both papers as November 2026 releases and lists them in its current working-paper collection reviewed on 23 November, but its public paper records do not state an exact day; those entries therefore report the month without substituting a retrieval date. The candidate search also reviewed IZA, CESifo, journal and publisher pages, author pages, and institutional repositories. Titles, complete author lists, series numbers, DOI information where supplied, dates as supplied, research designs, and abstract-level claims were checked against the institutional paper pages and, for the NBER entries, the papers' title pages and abstracts.",
+    "This issue covers 24–30 November 2026, the seven days after Issue 015. It includes two CEPR Discussion Papers, one ECB Working Paper, one Journal of Antitrust Enforcement research article, and one Journal of Economic Surveys survey article. The largest source accounts for two of the five entries. Publication dates and paper versions were checked against publisher or institutional records. The candidate search also examined NBER, ECGI, IZA, CESifo, and researcher and working-paper listings. Records that did not establish a release or revision within the window were not dated by their indexing or retrieval date. No extended lookback was needed.",
   latestResearch: [
     {
-      title: "Inference from Outcomes in the Market for Lemons",
-      authors: "Francesc Dilme and Nenad Kos",
-      releaseDate: "23 November 2026",
-      publicationStatus: "CEPR Discussion Paper 22208",
-      field: "Adverse selection · Partial identification",
+      title: "Oligopsony and Minimum Wage in Frictional Labor Markets",
+      authors: "Pierre Cahuc, Sara Signorelli, Antonin Bergeaud, and Clément Malgouyres",
+      releaseDate: "30 November 2026",
+      publicationStatus: "CEPR Discussion Paper 22233",
+      field: "Labor market power · Wage regulation",
       sourceLabel: "CEPR",
-      sourceHref: "https://cepr.org/publications/dp22208",
+      sourceHref: "https://cepr.org/publications/dp22233",
       researchQuestion:
-        "What can an analyst infer about hidden quality, welfare, and deadweight loss from the price and traded quantity observed in a market for lemons?",
+        "How do employer market power and search frictions interact, and what does that interaction imply for minimum-wage policy?",
       method:
-        "The paper develops a theoretical partial-identification framework in which a monopsonist posts a price to sellers who privately observe quality. It combines the observed quantity with the price's optimality condition to characterize rationalizable outcomes and sharp bounds on the quality distribution and welfare objects.",
+        "The authors estimate a search model on 64,270 French labor markets defined by occupation and commuting zone. In the model, a finite number of heterogeneous firms choose how many vacancies to post, and workers choose where to search.",
       contribution:
-        "The framework derives sharp bounds for producer surplus, consumer surplus, total welfare, and deadweight loss. A pointwise increase in buyer valuation narrows the set of rationalizable outcomes but can widen the producer-surplus range, and the characterizations extend to settings where only price is observed.",
+        "In the estimated model, eliminating employer market power raises wages and lowers profits but has comparatively small effects on efficiency. Increasing workers' share of the gains from a match produces larger efficiency gains; a uniform wage floor is a blunt instrument for doing so, and its effects vary little with concentration.",
       caveat:
-        "The results identify sets rather than point estimates and rely on the assumed preferences, market structure, and price-setting optimality. Applying the bounds to a legal or regulatory market would require evidence that the monopsony and information assumptions fit that institution.",
-      tags: ["Adverse selection", "Market for lemons", "Partial identification", "Welfare"]
+        "These are counterfactuals from a model estimated for France, not direct estimates from a minimum-wage reform. The results do not make employer concentration irrelevant to enforcement or establish that the same wage floor would work in other labor markets.",
+      tags: ["Oligopsony", "Minimum wage", "Search frictions", "France"]
     },
     {
-      title: "Cost Evidence and Welfare in Optimal Procurement",
-      authors: "Patrick W. Schmitz",
-      releaseDate: "19 November 2026",
-      publicationStatus: "CEPR Discussion Paper 22195",
-      field: "Public procurement · Verifiable evidence",
+      title: "Preference Disclosure, Product Design and Pricing",
+      authors: "Nenad Kos and Goonj Mohan",
+      releaseDate: "27 November 2026",
+      publicationStatus: "CEPR Discussion Paper 22227",
+      field: "Consumer protection · Personalized pricing",
       sourceLabel: "CEPR",
-      sourceHref: "https://cepr.org/publications/dp22195",
+      sourceHref: "https://cepr.org/publications/dp22227",
       researchQuestion:
-        "How does admitting verifiable supplier-cost evidence change a buyer's optimal procurement mechanism, profit, supplier selection, and total surplus?",
+        "When consumers can voluntarily describe their tastes, how do better product matches trade off against more finely targeted prices?",
       method:
-        "The paper characterizes profit-maximizing mechanisms for a buyer choosing between two ex ante identical suppliers who privately know both their costs and whether they possess evidence that verifies those costs. It compares optimal mechanisms with and without admissible evidence.",
+        "This theoretical paper uses a disclosure game, not a dataset. Consumers send unverifiable messages to a seller that can tailor both the product and its price. The paper characterizes equilibria under a log-concave distribution of tastes and considers extensions with quality differences and verifiable disclosure.",
       contribution:
-        "Allowing evidence weakly raises buyer profit but can reduce total surplus even when procurement becomes more frequent. The optimal mechanism favors evidence holders and can select a higher-cost supplier; evidence raises welfare when the procurement benefit is sufficiently small and lowers it when the benefit is sufficiently large.",
+        "In the equilibrium that yields the highest expected consumer surplus before tastes are known, everyone buys, but consumers with niche tastes reveal more and obtain better-tailored products at prices no lower than those paid by consumers who disclose less.",
       caveat:
-        "This is a theoretical benchmark with two symmetric suppliers and a specified evidence technology. Real procurement systems may include multidimensional quality, collusion, review costs, legal burdens of proof, and heterogeneous bidders that change the welfare comparison.",
-      tags: ["Procurement", "Mechanism design", "Evidence", "Information asymmetry"]
+        "The consumer-surplus result compares equilibria under the paper's assumptions. It is not evidence that personalized pricing improves consumer welfare in actual markets or that privacy and data-use costs are negligible.",
+      tags: ["Consumer disclosure", "Personalized pricing", "Product design"]
     },
     {
-      title: "The Political Consequences of Stakeholder Governance",
-      authors: "Doron Y. Levit, Markus Parlasca, and Paul Voss",
-      releaseDate: "19 November 2026",
-      publicationStatus:
-        "ECGI Finance Working Paper 1173/2026 · DOI 10.67929/ecgi-fin-1173-2026",
-      field: "Stakeholder governance · Corporate lobbying",
-      sourceLabel: "ECGI",
-      sourceHref:
-        "https://www.ecgi.global/publications/working-papers/the-political-consequences-of-stakeholder-governance",
+      title: "Synthetic controls meet Lucas! Unifying causal effects and structural decompositions",
+      authors: "Luis Herrera, Jakub Mistak, and Emiliano Toni",
+      releaseDate: "27 November 2026",
+      publicationStatus: "ECB Working Paper 3313",
+      field: "Policy evaluation · Trade and institutions",
+      sourceLabel: "European Central Bank",
+      sourceHref: "https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp3313~bef94fc3fa.en.pdf",
       researchQuestion:
-        "How do lobbying opacity, advocacy-group backlash, and delegated stakeholder governance interact to shape corporate profit, political polarization, and social welfare?",
+        "Can a synthetic-control estimate of a major institutional change be used to separate the channels behind it and assess alternative policy responses?",
       method:
-        "The authors develop a political-economy model in which corporate lobbying moves policy toward the firm's preferred outcome while advocacy groups respond. The model compares direct profit-oriented lobbying with delegation to a manager who places greater weight on citizen welfare.",
+        "The authors construct synthetic benchmarks for UK macroeconomic series around the 2016 Brexit referendum, then fit those gaps within a dynamic stochastic general equilibrium model. The model represents the referendum as an event affecting multiple structural channels.",
       contribution:
-        "Opaque lobbying can create a ratchet in which lobbying and backlash escalate with little or no policy gain for the firm. Delegating to a stakeholder-oriented manager can buy political quiet when conflict is small, but when firm-society conflict is large the same arrangement can benefit the firm while generating more extreme and socially harmful policies.",
+        "In the Brexit application, higher trade costs and weaker productivity account for the largest model-implied drags on long-run output; fiscal and monetary responses offset part of the loss. The method separates the estimated historical gap from a structural counterfactual.",
       caveat:
-        "The paper establishes a theoretical mechanism, not the average empirical effect of stakeholder governance. Conclusions depend on the modeled information environment, advocacy response, conflict magnitude, and manager preferences, so they do not imply that stakeholder governance is uniformly beneficial or harmful.",
-      tags: ["Stakeholder governance", "Lobbying", "Transparency", "Political economy"]
+        "The channel contributions and long-run results are model-dependent, not separately identified by the synthetic-control comparison. Their interpretation depends on the donor pool, structural assumptions, and how the referendum and subsequent changes enter the model.",
+      tags: ["Synthetic control", "Structural modeling", "Brexit", "Policy evaluation"]
     },
     {
-      title: "The CEO Overhang Effect",
-      authors: "Maria Cecilia Bustamante, Jakub Hajda, and Boris Nikolov",
-      releaseDate: "19 November 2026",
-      publicationStatus:
-        "ECGI Finance Working Paper 1172/2026 · DOI 10.67929/ecgi-fin-1172-2026",
-      field: "Executive incentives · Corporate finance",
-      sourceLabel: "ECGI",
-      sourceHref:
-        "https://www.ecgi.global/publications/working-papers/the-ceo-overhang-effect",
+      title: "Illusory convergence: disconnect in global merger control",
+      authors: "Kai-Fang (Rebecca) Lin",
+      releaseDate: "26 November 2026",
+      publicationStatus: "Journal of Antitrust Enforcement · Advance research article · DOI 10.1093/jaenfo/jnag014",
+      field: "Merger control · Comparative enforcement",
+      sourceLabel: "Oxford Academic",
+      sourceHref: "https://academic.oup.com/antitrust/advance-article-abstract/doi/10.1093/jaenfo/jnag014/9136034",
       researchQuestion:
-        "Why do investment, leverage, and share repurchases change over a CEO's tenure, and what agency cost arises when current and future CEOs both receive equity?",
+        "Does similarity in merger decisions mean that enforcers pursue the same statutory objectives, or can it conceal gaps between law and practice?",
       method:
-        "The paper documents tenure-related corporate-policy patterns and develops a dynamic model of sequential CEOs with finite horizons, base salary, and equity pay. Each CEO chooses investment, financing, and payout, and the model is calibrated to quantify the proposed mechanism.",
+        "The article compares the objectives expressed in legislation with those reflected in 59 merger decisions across ten jurisdictions from 2009 to 2023. It uses four measures to characterize gaps between statutory mandates and enforcement reasoning.",
       contribution:
-        "As turnover approaches, a growing share of capital returns and debt costs shifts toward future executives, giving the incumbent incentives to underinvest, increase leverage, and repurchase more shares. The calibration attributes an agency cost equal to about 6% of shareholder value to this CEO-overhang mechanism.",
+        "The study reports similar reasoning across jurisdictions despite differing statutory goals. In the decisions examined, smaller economies show larger gaps between mandates and reasoning, especially where statutes prescribe social objectives not reflected in the decisions.",
       caveat:
-        "The 6% figure is model-based rather than a direct experimental estimate, and the public abstract does not detail every dataset, identifying assumption, or calibration target. Other tenure-correlated forces, succession rules, and compensation designs may alter the mechanism's quantitative importance.",
-      tags: ["CEO tenure", "Executive compensation", "Investment", "Capital structure"]
+        "The comparison concerns the reasoning visible in the selected decisions. It does not by itself establish that convergence caused the gaps or measure the effects of enforcement on workers, consumers, or other groups.",
+      tags: ["Merger control", "Comparative law", "Antitrust enforcement"]
     },
     {
-      title: "Bureaucratic Rigidity and Battle Outcomes: Evidence from Military Logistics in the Ming Dynasty",
-      authors: "Jingjing Chen, Jianlei Han, Shing-Yi Wang, and Yongxiang Wang",
-      releaseDate: "November 2026 (exact day not stated by NBER)",
-      publicationStatus: "NBER Working Paper 36049 · DOI 10.3386/w36049",
-      field: "State capacity · Public organization",
-      sourceLabel: "NBER",
-      sourceHref: "https://www.nber.org/papers/w36049",
+      title: "Antitrust Law and Market Power in the Digital Economy: A Survey of Theory, Evidence, and Policy Design",
+      authors: "Zhenjian Wu",
+      releaseDate: "25 November 2026",
+      publicationStatus: "Journal of Economic Surveys · Survey article, first published online · DOI 10.1111/joes.70197",
+      field: "Digital competition · Antitrust remedies",
+      sourceLabel: "Wiley",
+      sourceHref: "https://doi.org/10.1111/joes.70197",
       researchQuestion:
-        "Can administrative rules intended to improve accountability reduce state effectiveness by making military logistics less adaptable?",
+        "What evidence distinguishes mechanisms of digital market power, and how should enforcers connect that evidence to the choice of remedy?",
       method:
-        "The authors study a 1492 Ming reform that replaced merchant grain delivery with a state relay system using prefecture handovers and fixed routes. They combine court records on supply shortages with 406 defensive battles and compare outcomes around formerly merchant-supplied and state-supplied garrisons, including settings where resupply difficulty and procedural costs differed.",
+        "A structured narrative review draws on 100 traceable records, including a core set of 22 empirical studies. The survey relates mechanisms such as network effects, defaults, and control of data to observable outcomes and potential remedies.",
       contribution:
-        "After the reform, formerly merchant-supplied garrisons recorded more shortages relative to state-supplied garrisons, and victory rates fell near the affected garrisons. Declines were largest in longer wars, walled-city defenses, routes crossing more prefectures, and places exposed to floods, droughts, or rugged terrain.",
+        "The author finds stronger evidence around discrete policy or product changes than for claims that require an unobserved innovation counterfactual or assume a data advantage. The article proposes assessing remedies by whether their targets are specific, compliance can be monitored, and mistakes can be reversed at acceptable cost.",
       caveat:
-        "The evidence comes from a specific historical military system, and the public abstract does not resolve every concern about garrison placement, conflict selection, or contemporaneous change. Translating the magnitude to modern agencies requires care even if the rigidity mechanism is more general.",
-      tags: ["State capacity", "Bureaucracy", "Public organization", "Historical evidence"]
-    },
-    {
-      title: "Are Republicans and Democrats Different Taxpayers? Evidence From Property Tax Appeals",
-      authors: "Brad C. Nathan, Ricardo Perez-Truglia, and Alejandro Zentner",
-      releaseDate: "November 2026 (exact day not stated by NBER)",
-      publicationStatus: "NBER Working Paper 36055 · DOI 10.3386/w36055",
-      field: "Tax administration · Political economy",
-      sourceLabel: "NBER",
-      sourceHref: "https://www.nber.org/papers/w36055",
-      researchQuestion:
-        "Do partisan differences in stated tax preferences translate into different propensities or motives to appeal property-tax assessments?",
-      method:
-        "The study first surveys beliefs about partisan differences, then links Dallas County administrative property-tax records to voting records. It benchmarks the partisan appeal gap against demographic gaps and uses quasi-experimental and field-experimental evidence to compare the motives underlying appeals.",
-      contribution:
-        "Respondents expect Republican homeowners to appeal more often, but the observed partisan gap is only 0.29 percentage points and is small relative to several demographic benchmarks. The quasi-experimental and experimental evidence indicates that Democrats and Republicans appeal for broadly similar reasons.",
-      caveat:
-        "Property-tax appeals are a legal and locally specific form of tax avoidance, not a complete measure of compliance or tax attitudes. Dallas County institutions, voter-file linkage, party classification, and appeal access may limit generalization to other taxes and jurisdictions.",
-      tags: ["Tax appeals", "Partisanship", "Administrative data", "Field experiment"]
+        "The review does not pool causal estimates or establish a uniform ranking of remedies across platforms. Its conclusions depend on the studies selected and the evidence they provide for each mechanism.",
+      tags: ["Digital platforms", "Market power", "Antitrust remedies", "Evidence review"]
     }
   ],
   methodsInIssue: [
     {
-      label: "Partial identification from equilibrium restrictions",
+      label: "Market models and policy counterfactuals",
       description:
-        "The market-for-lemons paper shows how price optimality and traded quantity can bound hidden quality and welfare without pretending that the data point-identify them."
+        "The wage and pricing papers isolate different mechanisms: one estimates a search model on French labor markets, while the other establishes equilibrium properties without fitting a dataset."
     },
     {
-      label: "Mechanism and political-economy theory",
+      label: "Synthetic comparisons and structural decomposition",
       description:
-        "The procurement and stakeholder-governance papers use formal models to isolate how evidence rules, opacity, backlash, and delegation can reverse intuitive welfare conclusions."
+        "The Brexit paper uses observed macroeconomic comparisons to discipline a model. Its estimates of individual channels require assumptions beyond those used to construct the synthetic benchmark."
     },
     {
-      label: "Dynamic calibration of executive incentives",
+      label: "Comparative coding and structured evidence review",
       description:
-        "The CEO-overhang paper links tenure patterns to a sequential-executive model and quantifies the mechanism through calibration; the resulting magnitude remains model-dependent."
-    },
-    {
-      label: "Institutional history and linked administrative records",
-      description:
-        "The bureaucracy and taxpayer papers combine institutional detail with historical or modern administrative data, while using comparison groups, experiments, or mechanism checks to distinguish observed patterns from simple description."
+        "The merger article compares statutory objectives with decision reasoning. The digital antitrust survey evaluates whether the available studies support particular explanations of market power and proposed remedies."
     }
   ],
   watchlist: [
-    "Whether partial-identification tools can be operationalized in regulated markets where quality and buyer preferences are only partly observed.",
-    "How procurement law should trade off verifiable cost evidence against selection distortions and evidence-production costs.",
-    "Which lobbying-disclosure and governance arrangements reduce political escalation without allowing delegation to obscure corporate influence.",
-    "Whether compensation and succession design can mitigate CEO-overhang incentives without inducing new short-termism or retention costs.",
-    "How procedural accountability can preserve flexibility in public organizations, and whether modern administrative data reproduce the historical rigidity mechanism.",
-    "Whether the small partisan gap in property-tax appeals generalizes across jurisdictions, tax types, and more legally consequential compliance decisions."
+    "Whether wage-floor effects differ across markets once bargaining power and search frictions are measured separately.",
+    "Which forms of consumer disclosure improve matching without imposing disproportionate price or privacy costs.",
+    "Whether merger decisions explain departures from statutory objectives and whether digital remedies are evaluated against observable compliance and competition measures.",
+    "How sensitive the Brexit decomposition is to alternative donor pools and structural restrictions."
   ]
 };
 
 export const WEEKLY_REPORT_SCHEDULE = {
   label: "Every Monday · 08:00",
   timezone: "China Standard Time (UTC+8)",
-  nextUpdate: "30 November 2026 · 08:00"
+  nextUpdate: "7 December 2026 · 08:00"
 };
