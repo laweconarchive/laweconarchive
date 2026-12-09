@@ -29,134 +29,152 @@ export type WeeklyReportIssue = {
 };
 
 export const WEEKLY_REPORT: WeeklyReportIssue = {
-  issue: "Issue 016",
-  publishedAt: "30 November 2026",
-  period: "Review window: 24–30 November 2026",
+  issue: "Issue 017",
+  publishedAt: "9 December 2026",
+  period: "Catch-up review window: 1–9 December 2026",
   headline:
-    "New research on minimum wages, personalized pricing, merger enforcement, digital antitrust, and the economic effects of Brexit",
+    "New research on credit regulation, cartel information sharing, political acquisitions, bankruptcy reform, and Korean corporate governance",
   editorialNote:
-    "This issue pairs two new journal articles with three discussion or working papers. The entries distinguish evidence from observed decisions and outcomes from implications that depend on a model.",
+    "This issue looks at how legal and market rules change firms' incentives: which loans banks make, what rivals learn about one another, whether firms grow to obtain political support, and how control is organized within firms and insolvency systems.",
   coverageNote:
-    "This issue covers 24–30 November 2026, the seven days after Issue 015. It includes two CEPR Discussion Papers, one ECB Working Paper, one Journal of Antitrust Enforcement research article, and one Journal of Economic Surveys survey article. The largest source accounts for two of the five entries. Publication dates and paper versions were checked against publisher or institutional records. The candidate search also examined NBER, ECGI, IZA, CESifo, and researcher and working-paper listings. Records that did not establish a release or revision within the window were not dated by their indexing or retrieval date. No extended lookback was needed.",
+    "The edition scheduled for 7 December was not published that day. This catch-up issue is dated 9 December and covers 1–9 December, so it includes the full interval after Issue 016 rather than dropping the first two days. Six papers come from four independent sources: NBER and ECGI contribute two each; CEPR and The Journal of Finance contribute one each. The NBER records give December 2026 without an exact day. The listed month is reported as such, not replaced by a discovery date. For ECGI records, the date of series publication is distinguished from the manuscript's recorded revision date. The search also checked IZA, CESifo, BIS, other journal and publisher pages, and author and university repositories.",
   latestResearch: [
     {
-      title: "Oligopsony and Minimum Wage in Frictional Labor Markets",
-      authors: "Pierre Cahuc, Sara Signorelli, Antonin Bergeaud, and Clément Malgouyres",
-      releaseDate: "30 November 2026",
-      publicationStatus: "CEPR Discussion Paper 22233",
-      field: "Labor market power · Wage regulation",
+      title: "Interest Rate Caps, Corporate Lending, and Bank Market Power: Evidence from Bangladesh",
+      authors: "Yusuke Kuroishi, Cameron LaPoint, and Yuhei Miyauchi",
+      releaseDate: "December 2026 (NBER does not specify the day)",
+      publicationStatus: "NBER Working Paper 36108 · DOI 10.3386/w36108",
+      field: "Bank regulation · Corporate credit",
+      sourceLabel: "NBER",
+      sourceHref: "https://www.nber.org/index.php/papers/w36108",
+      researchQuestion:
+        "Can a lending-rate cap expand corporate credit when banks have market power?",
+      method:
+        "The authors use credit registry data and Bangladesh's 2009 lending-rate cap. Their difference-in-differences designs exploit differences in branch lending rates before regulation to compare branches with different exposure to the cap.",
+      contribution:
+        "The paper estimates that a one-percentage-point rate reduction induced by the cap increased outstanding corporate lending by 36%, through both more loans and larger average balances. It finds no statistically significant increase in measured portfolio risk and no pricing spillovers to other product segments.",
+      caveat:
+        "The estimate concerns corporate loans, the exposure created by this particular cap, and the structure of the Bangladeshi banking market. It does not show that tighter caps always expand credit or that risks outside the measured portfolio outcomes were unchanged.",
+      tags: ["Interest rate caps", "Bank market power", "Corporate lending", "Bangladesh"]
+    },
+    {
+      title: "Do Information Sharing Platforms Facilitate Coordination? Evidence from the Collapse of a Cartel",
+      authors: "Robert Clark and Jean-François Houde",
+      releaseDate: "December 2026 (NBER does not specify the day)",
+      publicationStatus: "NBER Working Paper 36092 · DOI 10.3386/w36092",
+      field: "Antitrust enforcement · Information exchange",
+      sourceLabel: "NBER",
+      sourceHref: "https://www.nber.org/papers/w36092",
+      researchQuestion:
+        "Can a third party's sales-volume reports help rivals coordinate prices even if the provider does not actively organize the cartel?",
+      method:
+        "The authors model the role of volume reports alongside direct communication. Using station participation and sales data from Québec gasoline markets, they examine how demand for the reports changed after the Competition Bureau's 2006 investigation disrupted the cartels.",
+      contribution:
+        "Participation fell by 13 percentage points but did not disappear, consistent with the reports having both coordination and efficiency value. Sales shifted toward neighborhoods where stations stopped sharing, a pattern the authors interpret as consistent with more aggressive pricing.",
+      caveat:
+        "The evidence concerns a specific cartel episode and reporting service. It does not show that every form of third-party data sharing facilitates collusion or that continued participation isolates the efficiency benefits.",
+      tags: ["Cartels", "Information sharing", "Gasoline markets", "Québec"]
+    },
+    {
+      title: "A Theory of Political Acquisitions",
+      authors: "Matteo Broso and Tommaso Valletti",
+      releaseDate: "6 December 2026",
+      publicationStatus: "CEPR Discussion Paper 22253",
+      field: "Merger incentives · Political economy",
       sourceLabel: "CEPR",
-      sourceHref: "https://cepr.org/publications/dp22233",
+      sourceHref: "https://cepr.org/publications/dp22253",
       researchQuestion:
-        "How do employer market power and search frictions interact, and what does that interaction imply for minimum-wage policy?",
+        "Can a firm acquire competitors because growing larger changes the political support it expects to receive?",
       method:
-        "The authors estimate a search model on 64,270 French labor markets defined by occupation and commuting zone. In the model, a finite number of heterogeneous firms choose how many vacancies to post, and workers choose where to search.",
+        "A dynamic model links acquisitions and lobbying to an incumbent politician's electoral incentives. Larger firms are less likely to face distress in the model, but cause greater political fallout if they do. The paper derives equilibrium behavior rather than estimating it from transaction data.",
       contribution:
-        "In the estimated model, eliminating employer market power raises wages and lowers profits but has comparatively small effects on efficiency. Increasing workers' share of the gains from a match produces larger efficiency gains; a uniform wage floor is a blunt instrument for doing so, and its effects vary little with concentration.",
+        "A firm may acquire a rival to secure political support. The model predicts that neither the support a firm receives as it grows nor the frequency of politically motivated acquisitions as reelection incentives strengthen need move in a single direction.",
       caveat:
-        "These are counterfactuals from a model estimated for France, not direct estimates from a minimum-wage reform. The results do not make employer concentration irrelevant to enforcement or establish that the same wage floor would work in other labor markets.",
-      tags: ["Oligopsony", "Minimum wage", "Search frictions", "France"]
+        "The result identifies a possible acquisition motive under the model's assumptions. It does not establish that acquisition size or political access is sufficient evidence of that motive in merger review.",
+      tags: ["Mergers", "Lobbying", "Political support", "Industrial organization"]
     },
     {
-      title: "Preference Disclosure, Product Design and Pricing",
-      authors: "Nenad Kos and Goonj Mohan",
-      releaseDate: "27 November 2026",
-      publicationStatus: "CEPR Discussion Paper 22227",
-      field: "Consumer protection · Personalized pricing",
-      sourceLabel: "CEPR",
-      sourceHref: "https://cepr.org/publications/dp22227",
+      title: "The Global Diffusion of Chapter 11: Myths and Realities",
+      authors: "Aurelio Gurrea-Martínez",
+      releaseDate: "3 December 2026 (manuscript revised 2 December 2026)",
+      publicationStatus: "ECGI Law Working Paper 983/2026 · DOI 10.67929/ecgi-law-983-2026 · Forthcoming in The American Journal of Comparative Law",
+      field: "Corporate insolvency · Comparative law",
+      sourceLabel: "ECGI",
+      sourceHref: "https://www.ecgi.global/publications/working-papers/the-global-diffusion-of-chapter-11-myths-and-realities",
       researchQuestion:
-        "When consumers can voluntarily describe their tastes, how do better product matches trade off against more finely targeted prices?",
+        "When jurisdictions adopt features associated with US Chapter 11, how far do their insolvency systems actually converge?",
       method:
-        "This theoretical paper uses a disclosure game, not a dataset. Consumers send unverifiable messages to a seller that can tailor both the product and its price. The paper characterizes equilibria under a log-concave distribution of tastes and considers extensions with quality differences and verifiable disclosure.",
+        "The paper compares insolvency rules and procedures across Asia, Europe, Africa, the Americas, and the Middle East. It distinguishes close copies from adapted rules and examines how each borrowed mechanism fits the local insolvency framework.",
       contribution:
-        "In the equilibrium that yields the highest expected consumer surplus before tastes are known, everyone buys, but consumers with niche tastes reveal more and obtain better-tailored products at prices no lower than those paid by consumers who disclose less.",
+        "The author finds convergence at the level of selected restructuring tools rather than wholesale transplantation. Even where systems borrow several features, the procedures and wider institutional structures in which those tools operate can remain quite different.",
       caveat:
-        "The consumer-surplus result compares equilibria under the paper's assumptions. It is not evidence that personalized pricing improves consumer welfare in actual markets or that privacy and data-use costs are negligible.",
-      tags: ["Consumer disclosure", "Personalized pricing", "Product design"]
+        "The comparison documents legal design and diffusion. It does not estimate whether a borrowed feature improves recoveries, saves more firms, or works in the same way where courts and credit markets differ.",
+      tags: ["Chapter 11", "Restructuring", "Legal transplants", "Comparative law"]
     },
     {
-      title: "Synthetic controls meet Lucas! Unifying causal effects and structural decompositions",
-      authors: "Luis Herrera, Jakub Mistak, and Emiliano Toni",
-      releaseDate: "27 November 2026",
-      publicationStatus: "ECB Working Paper 3313",
-      field: "Policy evaluation · Trade and institutions",
-      sourceLabel: "European Central Bank",
-      sourceHref: "https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp3313~bef94fc3fa.en.pdf",
+      title: "Green Capital Requirements: Prudential Regulation, Credit Allocation, and Climate Policy",
+      authors: "Martin Oehmke and Marcus M. Opp",
+      releaseDate: "3 December 2026",
+      publicationStatus: "The Journal of Finance · First published online · DOI 10.1111/jofi.70104",
+      field: "Prudential regulation · Climate finance",
+      sourceLabel: "The Journal of Finance",
+      sourceHref: "https://doi.org/10.1111/jofi.70104",
       researchQuestion:
-        "Can a synthetic-control estimate of a major institutional change be used to separate the channels behind it and assess alternative policy responses?",
+        "What happens to credit allocation when supervisors raise bank capital requirements for loans to high-emitting firms?",
       method:
-        "The authors construct synthetic benchmarks for UK macroeconomic series around the 2016 Brexit referendum, then fit those gaps within a dynamic stochastic general equilibrium model. The model represents the referendum as an event affecting multiple structural channels.",
+        "A theoretical model of bank lending and capital requirements distinguishes prudential objectives from the goal of reducing carbon externalities. It also considers how bank regulation interacts with a government's ability to commit to future carbon taxation. The results do not come from an estimated bank dataset.",
       contribution:
-        "In the Brexit application, higher trade costs and weaker productivity account for the largest model-implied drags on long-run output; fiscal and monetary responses offset part of the loss. The method separates the estimated historical gap from a structural counterfactual.",
+        "Tighter capital requirements on high-emitting loans can absorb scarce bank capital and reduce clean lending, even when the prudential adjustment is justified by transition risk. In the model, capital rules can also make future environmental policy more credible by changing banks' exposure before that policy is adopted.",
       caveat:
-        "The channel contributions and long-run results are model-dependent, not separately identified by the synthetic-control comparison. Their interpretation depends on the donor pool, structural assumptions, and how the referendum and subsequent changes enter the model.",
-      tags: ["Synthetic control", "Structural modeling", "Brexit", "Policy evaluation"]
+        "The direction and size of any reallocation depend on bank equity, borrower risk, financing alternatives, and the environmental policy regime. This is not an empirical estimate of how a specific capital rule would affect lending or emissions.",
+      tags: ["Bank capital", "Credit allocation", "Transition risk", "Climate policy"]
     },
     {
-      title: "Illusory convergence: disconnect in global merger control",
-      authors: "Kai-Fang (Rebecca) Lin",
-      releaseDate: "26 November 2026",
-      publicationStatus: "Journal of Antitrust Enforcement · Advance research article · DOI 10.1093/jaenfo/jnag014",
-      field: "Merger control · Comparative enforcement",
-      sourceLabel: "Oxford Academic",
-      sourceHref: "https://academic.oup.com/antitrust/advance-article-abstract/doi/10.1093/jaenfo/jnag014/9136034",
+      title: "The Enduring Relevance of the Controlling Minority Shareholder in Korean Corporate Governance",
+      authors: "Kon Sik Kim",
+      releaseDate: "1 December 2026 (manuscript revised 26 November 2026)",
+      publicationStatus: "ECGI Law Working Paper 982/2026 · DOI 10.67929/ecgi-law-982-2026",
+      field: "Corporate governance · Controlling shareholders",
+      sourceLabel: "ECGI",
+      sourceHref: "https://www.ecgi.global/publications/working-papers/the-enduring-relevance-of-the-controlling-minority-shareholder-in",
       researchQuestion:
-        "Does similarity in merger decisions mean that enforcers pursue the same statutory objectives, or can it conceal gaps between law and practice?",
+        "Why has control of Korean business groups by shareholders with comparatively limited cash-flow rights persisted despite conflicts with outside investors?",
       method:
-        "The article compares the objectives expressed in legislation with those reflected in 59 merger decisions across ten jurisdictions from 2009 to 2023. It uses four measures to characterize gaps between statutory mandates and enforcement reasoning.",
+        "The paper uses Korean legal materials, institutional history, and examples of business-group governance to examine the role of the controlling shareholder, or chongsu. It is an institutional analysis rather than a causal estimate from firm-level data.",
       contribution:
-        "The study reports similar reasoning across jurisdictions despite differing statutory goals. In the decisions examined, smaller economies show larger gaps between mandates and reasoning, especially where statutes prescribe social objectives not reflected in the decisions.",
+        "The author argues that the same concentration of control that permits related-party transactions and other forms of tunneling may also help coordinate group firms and sustain long-term decisions. That trade-off motivates reforms aimed at curbing conflicts without assuming all coordination benefits are dispensable.",
       caveat:
-        "The comparison concerns the reasoning visible in the selected decisions. It does not by itself establish that convergence caused the gaps or measure the effects of enforcement on workers, consumers, or other groups.",
-      tags: ["Merger control", "Comparative law", "Antitrust enforcement"]
-    },
-    {
-      title: "Antitrust Law and Market Power in the Digital Economy: A Survey of Theory, Evidence, and Policy Design",
-      authors: "Zhenjian Wu",
-      releaseDate: "25 November 2026",
-      publicationStatus: "Journal of Economic Surveys · Survey article, first published online · DOI 10.1111/joes.70197",
-      field: "Digital competition · Antitrust remedies",
-      sourceLabel: "Wiley",
-      sourceHref: "https://doi.org/10.1111/joes.70197",
-      researchQuestion:
-        "What evidence distinguishes mechanisms of digital market power, and how should enforcers connect that evidence to the choice of remedy?",
-      method:
-        "A structured narrative review draws on 100 traceable records, including a core set of 22 empirical studies. The survey relates mechanisms such as network effects, defaults, and control of data to observable outcomes and potential remedies.",
-      contribution:
-        "The author finds stronger evidence around discrete policy or product changes than for claims that require an unobserved innovation counterfactual or assume a data advantage. The article proposes assessing remedies by whether their targets are specific, compliance can be monitored, and mistakes can be reversed at acceptable cost.",
-      caveat:
-        "The review does not pool causal estimates or establish a uniform ranking of remedies across platforms. Its conclusions depend on the studies selected and the evidence they provide for each mechanism.",
-      tags: ["Digital platforms", "Market power", "Antitrust remedies", "Evidence review"]
+        "The article does not quantify whether benefits outweigh costs for particular groups or establish that concentrated control explains the Korea discount. Its institutional account should not be extrapolated to other ownership systems without comparable evidence.",
+      tags: ["Controlling shareholders", "Business groups", "Related-party transactions", "Korea"]
     }
   ],
   methodsInIssue: [
     {
-      label: "Market models and policy counterfactuals",
+      label: "Regulatory and enforcement episodes",
       description:
-        "The wage and pricing papers isolate different mechanisms: one estimates a search model on French labor markets, while the other establishes equilibrium properties without fitting a dataset."
+        "The Bangladesh paper compares branch exposure to a lending-rate cap. The Québec paper studies the drop in demand for sales reports when coordinated conduct was disrupted."
     },
     {
-      label: "Synthetic comparisons and structural decomposition",
+      label: "Formal models of political and financial incentives",
       description:
-        "The Brexit paper uses observed macroeconomic comparisons to discipline a model. Its estimates of individual channels require assumptions beyond those used to construct the synthetic benchmark."
+        "The merger and bank-capital papers derive indirect effects from models of political support and scarce bank equity. Neither estimates the frequency or size of those effects in actual markets."
     },
     {
-      label: "Comparative coding and structured evidence review",
+      label: "Comparative and institutional legal analysis",
       description:
-        "The merger article compares statutory objectives with decision reasoning. The digital antitrust survey evaluates whether the available studies support particular explanations of market power and proposed remedies."
+        "The insolvency paper tracks specific legal mechanisms rather than adoption labels; the Korea paper interprets concentrated control through local laws, institutions, and group structure."
     }
   ],
   watchlist: [
-    "Whether wage-floor effects differ across markets once bargaining power and search frictions are measured separately.",
-    "Which forms of consumer disclosure improve matching without imposing disproportionate price or privacy costs.",
-    "Whether merger decisions explain departures from statutory objectives and whether digital remedies are evaluated against observable compliance and competition measures.",
-    "How sensitive the Brexit decomposition is to alternative donor pools and structural restrictions."
+    "Whether lending-rate caps reallocate credit between established borrowers and applicants without existing bank relationships.",
+    "How the age and detail of shared sales data affect their competitive value and their usefulness for coordination.",
+    "Whether the effects of restructuring tools vary with local court capacity and the rights of creditors.",
+    "How bank capital rules interact with nonbank financing and how governance reforms change the balance between coordination and investor protection."
   ]
 };
 
 export const WEEKLY_REPORT_SCHEDULE = {
   label: "Every Monday · 08:00",
   timezone: "China Standard Time (UTC+8)",
-  nextUpdate: "7 December 2026 · 08:00"
+  nextUpdate: "14 December 2026 · 08:00"
 };

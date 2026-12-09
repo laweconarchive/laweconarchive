@@ -14,6 +14,7 @@ import { WEEKLY_REPORT as ISSUE_012 } from "@/lib/weekly-reports/issue-012";
 import { WEEKLY_REPORT as ISSUE_013 } from "@/lib/weekly-reports/issue-013";
 import { WEEKLY_REPORT as ISSUE_014 } from "@/lib/weekly-reports/issue-014";
 import { WEEKLY_REPORT as ISSUE_015 } from "@/lib/weekly-reports/issue-015";
+import { WEEKLY_REPORT as ISSUE_016 } from "@/lib/weekly-reports/issue-016";
 
 export type WeeklyReportArchiveEntry = {
   slug: string;
@@ -22,7 +23,8 @@ export type WeeklyReportArchiveEntry = {
 };
 
 export const WEEKLY_REPORT_ARCHIVE: WeeklyReportArchiveEntry[] = [
-  { slug: "issue-016", report: WEEKLY_REPORT, current: true },
+  { slug: "issue-017", report: WEEKLY_REPORT, current: true },
+  { slug: "issue-016", report: ISSUE_016, current: false },
   { slug: "issue-015", report: ISSUE_015, current: false },
   { slug: "issue-014", report: ISSUE_014, current: false },
   { slug: "issue-013", report: ISSUE_013, current: false },

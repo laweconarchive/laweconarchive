@@ -7,6 +7,17 @@ export type UpdateEntry = {
 
 export const UPDATE_ENTRIES: UpdateEntry[] = [
   {
+    date: "2026-12-09",
+    title: "Research Weekly Issue 017 published",
+    summary:
+      "The catch-up edition reviews six papers from four independent sources on credit regulation, cartel information sharing, political acquisitions, insolvency law, and corporate governance.",
+    items: [
+      "Published Issue 017 on 9 December with an explicitly labeled 1–9 December catch-up window after the scheduled 7 December edition was missed.",
+      "Preserved the full text of Issue 016 in the archive and set the next update for 14 December at 08:00 China Standard Time.",
+      "Distinguished journal, series, and manuscript dates; NBER sources list a month but no exact day."
+    ]
+  },
+  {
     date: "2026-11-30",
     title: "Research Weekly Issue 016 published",
     summary:
