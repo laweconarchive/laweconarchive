@@ -7,6 +7,17 @@ export type UpdateEntry = {
 
 export const UPDATE_ENTRIES: UpdateEntry[] = [
   {
+    date: "2026-12-14",
+    title: "Research Weekly Issue 018 published",
+    summary:
+      "Six papers from five sources cover persistent discrimination, securities leverage, consumer credit, cross-border incorporation, and sustainability governance.",
+    items: [
+      "Reviewed 10–14 December, the interval after the 9 December catch-up edition.",
+      "Archived the full text of Issue 017 and set the next update for 21 December at 08:00 China Standard Time.",
+      "Verified publication dates against journal or institutional pages and distinguished the ECGI series dates from manuscript revision dates."
+    ]
+  },
+  {
     date: "2026-12-09",
     title: "Research Weekly Issue 017 published",
     summary:
